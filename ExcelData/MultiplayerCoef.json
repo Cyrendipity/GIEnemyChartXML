@@ -1,0 +1,482 @@
+[
+  {
+    "MultiplayerGroup": 1,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 1,
+    "PlayerNum": 2,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 1,
+    "PlayerNum": 3,
+    "HpRatio": 2,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.7,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 1,
+    "PlayerNum": 4,
+    "HpRatio": 2.5,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 2,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 201,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 201,
+    "PlayerNum": 2,
+    "HpRatio": 1.25,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.25,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.25
+  },
+  {
+    "MultiplayerGroup": 201,
+    "PlayerNum": 3,
+    "HpRatio": 1.4,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.4,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.4
+  },
+  {
+    "MultiplayerGroup": 201,
+    "PlayerNum": 4,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 101,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 101,
+    "PlayerNum": 2,
+    "HpRatio": 1.52,
+    "AtkRatio": 1.1,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 101,
+    "PlayerNum": 3,
+    "HpRatio": 2.03,
+    "AtkRatio": 1.25,
+    "EndRatio": 3,
+    "ShdRatio": 1.7,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 101,
+    "PlayerNum": 4,
+    "HpRatio": 2.54,
+    "AtkRatio": 1.4,
+    "EndRatio": 4,
+    "ShdRatio": 2,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 102,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 102,
+    "PlayerNum": 2,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 102,
+    "PlayerNum": 3,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 102,
+    "PlayerNum": 4,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 103,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 103,
+    "PlayerNum": 2,
+    "HpRatio": 1.25,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 103,
+    "PlayerNum": 3,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.7,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 103,
+    "PlayerNum": 4,
+    "HpRatio": 1.75,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 2,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 104,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 104,
+    "PlayerNum": 2,
+    "HpRatio": 1.25,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.6,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 104,
+    "PlayerNum": 3,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 2.3,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 104,
+    "PlayerNum": 4,
+    "HpRatio": 1.75,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 3,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 105,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 105,
+    "PlayerNum": 2,
+    "HpRatio": 1.4,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.33,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 105,
+    "PlayerNum": 3,
+    "HpRatio": 1.8,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.66,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 105,
+    "PlayerNum": 4,
+    "HpRatio": 2.2,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 2,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 106,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 106,
+    "PlayerNum": 2,
+    "HpRatio": 1.7,
+    "AtkRatio": 1.15,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.3
+  },
+  {
+    "MultiplayerGroup": 106,
+    "PlayerNum": 3,
+    "HpRatio": 2.35,
+    "AtkRatio": 1.3,
+    "EndRatio": 3,
+    "ShdRatio": 1.7,
+    "ChgbarRatio": 1.4,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 106,
+    "PlayerNum": 4,
+    "HpRatio": 2.95,
+    "AtkRatio": 1.45,
+    "EndRatio": 4,
+    "ShdRatio": 2,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.6
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 2,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 3,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 4,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 5,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 6,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 7,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 107,
+    "PlayerNum": 8,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 108,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 108,
+    "PlayerNum": 2,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 108,
+    "PlayerNum": 3,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 108,
+    "PlayerNum": 4,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.25,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 109,
+    "PlayerNum": 1,
+    "HpRatio": 1,
+    "AtkRatio": 1,
+    "EndRatio": 1,
+    "ShdRatio": 1,
+    "ChgbarRatio": 1,
+    "VwdRatio": 1
+  },
+  {
+    "MultiplayerGroup": 109,
+    "PlayerNum": 2,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 2,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 109,
+    "PlayerNum": 3,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 3,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.5
+  },
+  {
+    "MultiplayerGroup": 109,
+    "PlayerNum": 4,
+    "HpRatio": 1.5,
+    "AtkRatio": 1,
+    "EndRatio": 4,
+    "ShdRatio": 1.5,
+    "ChgbarRatio": 1.5,
+    "VwdRatio": 1.5
+  }
+]

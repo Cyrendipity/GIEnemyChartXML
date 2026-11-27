@@ -127,7 +127,7 @@
 	<mx:Text styleName="textStyle9" x="1472" y="768" width="128" text="支霆痹麻："/>
 	<mx:Text styleName="textStyle9" x="1472" y="448" width="128" text="奋勇："/>
 	<mx:Text styleName="textStyle10" x="1472" y="250" width="512" alpha="0.9" text="上限600点，每次「小酌」与 「酣饮」至多+49%/+96%；若受「星烁反应」影响，豪意值积累效率变为75%，则「小酌」与「酣饮」分别+42%/+72%。当退出「奋勇」状态时，增量积累效率将额外降低至原来的30%，与其他乘算。(N4) 退出「奋勇」状态时，积累效率不再额外降低。(N5) 「小酌」与 「酣饮」至多+31.5%/+100%；「酣饮」增量受星烁反应影响的积累效率变为90%，「小酌」增量不受星烁影响。"/>
-	<mx:Text styleName="textStyle10" x="1472" y="794" width="512" alpha="0.9" text="锚定者受到足够多的雷元素伤害时会麻痹，突然中断技能。麻痹值上限90点，当锚定者受到无附着雷/n单位雷/星超导雷伤害时，麻痹值增加0.8/2n/10点，若处于「奋勇」状态则麻痹值上限减半。(N5) 处于/不处于「奋勇」状态的上限变为375/750点，受到无附着雷/n单位雷/星超导雷伤害时，麻痹值增加8/20n/80点(奋勇)或1/2.5n/10点(非奋勇)。"/>
+	<mx:Text styleName="textStyle10" x="1472" y="794" width="512" alpha="0.9" text="锚定者受到足够多的雷元素伤害时会麻痹，突然中断技能。麻痹值上限450点，当锚定者受到无附着雷/n单位雷/星超导雷伤害时，麻痹值增加+4/10n/50点，若处于「奋勇」状态则麻痹值上限减半。(N5) 受到无附着雷/n单位雷/星超导雷伤害时，麻痹值+0.6/1.5n/6点(非奋勇)或+4.8/12n/48点(奋勇)。"/>
 	<mx:Text styleName="textStyle10" x="1472" y="474" width="512" alpha="0.9" text="豪意值满时进入「奋勇」状态，期间豪意值将不断下降，每秒-7.5，持续约80s。「奋勇」状态下受到无附着雷/n单位雷/星超导雷伤时-4/-10n/-50点豪意值。(N4) 「奋勇」状态下攻击力提升25%。(N5) 豪意值改为每秒-15，持续约40s。期间将展开「水漫屏障」；「奋勇」状态下攻击力提升变为30%。「奋勇」状态下受到无附着雷/n单位雷/星超导雷伤时改为-4.8/-12n/-48点豪意值。"/>
 	<mx:Image source="Image7.png" x="1006" y="847" width="100" height="99"/>
 	<mx:Image source="Image8.png" x="1166" y="847" width="100" height="99"/>
@@ -151,7 +151,7 @@
 	<mx:Text styleName="textStyle16" x="1120" y="768" width="160" text="17417"/>
 	<mx:Text styleName="textStyle16" x="1120" y="704" width="160" text="33517378"/>
 	<mx:Text styleName="textStyle18" x="1120" y="736" width="160" alpha="0.6" text="× 12.4"/>
-	<mx:Text styleName="textStyle7" x="666" y="619" width="108" text="困难 - N3Lv.90"/>
+	<mx:Text styleName="textStyle19" x="666" y="619" width="108" text="困难 - N3Lv.90"/>
 	<mx:Text styleName="textStyle19" x="826" y="619" width="108" text="险恶 - N4Lv.100"/>
 	<mx:Text styleName="textStyle19" x="987" y="619" width="108" text="无畏 - N5Lv.105"/>
 	<mx:Text styleName="textStyle19" x="1147" y="619" width="108" text="绝境 - N6Lv.110"/>

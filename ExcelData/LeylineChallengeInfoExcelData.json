@@ -1,0 +1,266 @@
+[
+  {
+    "TipTags": "MELT",
+    "Type": "Advantages",
+    "Description": "融化",
+    "IconPath": "static/images/StygianIcon/MELT.png"
+  },
+  {
+    "TipTags": "EVAPORATE",
+    "Type": "Advantages",
+    "Description": "蒸发",
+    "IconPath": "static/images/StygianIcon/EVAPORATE.png"
+  },
+  {
+    "TipTags": "NIGHTSOUL",
+    "Type": "Advantages",
+    "Description": "夜魂加持",
+    "IconPath": "static/images/StygianIcon/NIGHTSOUL.png"
+  },
+  {
+    "TipTags": "PYRO",
+    "Type": "Advantages",
+    "Description": "火元素",
+    "IconPath": "static/images/StygianIcon/PYRO.png"
+  },
+  {
+    "TipTags": "DIS_PYRO",
+    "Type": "Disadvantages",
+    "Description": "劣势·火元素",
+    "IconPath": "static/images/StygianIcon/DIS_PYRO.png"
+  },
+  {
+    "TipTags": "HYDRO",
+    "Type": "Advantages",
+    "Description": "水元素",
+    "IconPath": "static/images/StygianIcon/HYDRO.png"
+  },
+  {
+    "TipTags": "DIS_HYDRO",
+    "Type": "Disadvantages",
+    "Description": "劣势·水元素",
+    "IconPath": "static/images/StygianIcon/DIS_HYDRO.png"
+  },
+  {
+    "TipTags": "ELECTRO",
+    "Type": "Advantages",
+    "Description": "雷元素",
+    "IconPath": "static/images/StygianIcon/ELECTRO.png"
+  },
+  {
+    "TipTags": "DIS_ELECTRO",
+    "Type": "Disadvantages",
+    "Description": "劣势·雷元素",
+    "IconPath": "static/images/StygianIcon/DIS_ELECTRO.png"
+  },
+  {
+    "TipTags": "CRYO",
+    "Type": "Advantages",
+    "Description": "冰元素",
+    "IconPath": "static/images/StygianIcon/CRYO.png"
+  },
+  {
+    "TipTags": "DIS_CRYO",
+    "Type": "Disadvantages",
+    "Description": "劣势·冰元素",
+    "IconPath": "static/images/StygianIcon/DIS_CRYO.png"
+  },
+  {
+    "TipTags": "DENDRO",
+    "Type": "Advantages",
+    "Description": "草元素",
+    "IconPath": "static/images/StygianIcon/DENDRO.png"
+  },
+  {
+    "TipTags": "DIS_DENDRO",
+    "Type": "Disadvantages",
+    "Description": "劣势·草元素",
+    "IconPath": "static/images/StygianIcon/DIS_DENDRO.png"
+  },
+  {
+    "TipTags": "ANEMO",
+    "Type": "Advantages",
+    "Description": "风元素",
+    "IconPath": "static/images/StygianIcon/ANEMO.png"
+  },
+  {
+    "TipTags": "DIS_ANEMO",
+    "Type": "Disadvantages",
+    "Description": "劣势·风元素",
+    "IconPath": "static/images/StygianIcon/DIS_ANEMO.png"
+  },
+  {
+    "TipTags": "GEO",
+    "Type": "Advantages",
+    "Description": "岩元素",
+    "IconPath": "static/images/StygianIcon/GEO.png"
+  },
+  {
+    "TipTags": "DIS_GEO",
+    "Type": "Disadvantages",
+    "Description": "劣势·岩元素",
+    "IconPath": "static/images/StygianIcon/DIS_GEO.png"
+  },
+  {
+    "TipTags": "HEALING",
+    "Type": "Advantages",
+    "Description": "治疗",
+    "IconPath": "static/images/StygianIcon/HEALING.png"
+  },
+  {
+    "TipTags": "PLUNGING",
+    "Type": "Advantages",
+    "Description": "下落攻击",
+    "IconPath": "static/images/StygianIcon/PLUNGING.png"
+  },
+  {
+    "TipTags": "E_SWIRL",
+    "Type": "Advantages",
+    "Description": "雷扩散",
+    "IconPath": "static/images/StygianIcon/E_SWIRL.png"
+  },
+  {
+    "TipTags": "P_SWIRL",
+    "Type": "Advantages",
+    "Description": "火扩散",
+    "IconPath": "static/images/StygianIcon/P_SWIRL.png"
+  },
+  {
+    "TipTags": "E_CHARGED",
+    "Type": "Advantages",
+    "Description": "感电",
+    "IconPath": "static/images/StygianIcon/E_CHARGED.png"
+  },
+  {
+    "TipTags": "LUNAR_REAC",
+    "Type": "Advantages",
+    "Description": "月曜反应",
+    "IconPath": "static/images/StygianIcon/LUNAR_REAC.png"
+  },
+  {
+    "TipTags": "HIGH_FREQ",
+    "Type": "Advantages",
+    "Description": "高频攻击",
+    "IconPath": "static/images/StygianIcon/HIGH_FREQ.png"
+  },
+  {
+    "TipTags": "DIS_HIGH_FREQ",
+    "Type": "Disadvantages",
+    "Description": "劣势·高频攻击",
+    "IconPath": "static/images/StygianIcon/DIS_HIGH_FREQ.png"
+  },
+  {
+    "TipTags": "SHIELD",
+    "Type": "Advantages",
+    "Description": "护盾",
+    "IconPath": "static/images/StygianIcon/SHIELD.png"
+  },
+  {
+    "TipTags": "HPDEBT",
+    "Type": "Advantages",
+    "Description": "生命之契",
+    "IconPath": "static/images/StygianIcon/HPDEBT.png"
+  },
+  {
+    "TipTags": "MULTI_ELEM",
+    "Type": "Advantages",
+    "Description": "多元素",
+    "IconPath": "static/images/StygianIcon/HIGH_FREQ.png"
+  },
+  {
+    "TipTags": "LOW_FREQ",
+    "Type": "Advantages",
+    "Description": "低频攻击",
+    "IconPath": "static/images/StygianIcon/LOW_FREQ.png"
+  },
+  {
+    "TipTags": "RANGED",
+    "Type": "Advantages",
+    "Description": "远程攻击",
+    "IconPath": "static/images/StygianIcon/RANGED.png"
+  },
+  {
+    "TipTags": "DIS_MELEE",
+    "Type": "Disadvantages",
+    "Description": "劣势·近战攻击",
+    "IconPath": "static/images/StygianIcon/DIS_MELEE.png"
+  },
+  {
+    "TipTags": "AGGREGATE",
+    "Type": "Advantages",
+    "Description": "聚怪",
+    "IconPath": "static/images/StygianIcon/AGGREGATE.png"
+  },
+  {
+    "TipTags": "DIS_SINGLE_ELEM",
+    "Type": "Disadvantages",
+    "Description": "劣势·单元素",
+    "IconPath": "static/images/StygianIcon/DIS_SINGLE_ELEM.png"
+  },
+  {
+    "TipTags": "OVERLOADED",
+    "Type": "Advantages",
+    "Description": "超载",
+    "IconPath": "static/images/StygianIcon/OVERLOADED.png"
+  },
+  {
+    "TipTags": "MOONSIGN",
+    "Type": "Advantages",
+    "Description": "满辉",
+    "IconPath": "static/images/StygianIcon/MOONSIGN.png"
+  },
+  {
+    "TipTags": "BLOOM",
+    "Type": "Advantages",
+    "Description": "绽放",
+    "IconPath": "static/images/StygianIcon/BLOOM.png"
+  },
+  {
+    "TipTags": "PNEUMA",
+    "Type": "Advantages",
+    "Description": "始基力·芒",
+    "IconPath": "static/images/StygianIcon/PNEUMA.png"
+  },
+  {
+    "TipTags": "OUSIA",
+    "Type": "Advantages",
+    "Description": "始基力·荒",
+    "IconPath": "static/images/StygianIcon/OUSIA.png"
+  },
+  {
+    "TipTags": "BOW",
+    "Type": "Advantages",
+    "Description": "弓箭",
+    "IconPath": "static/images/StygianIcon/BOW.png"
+  },
+  {
+    "TipTags": "SWORD",
+    "Type": "Advantages",
+    "Description": "单手剑",
+    "IconPath": "static/images/StygianIcon/SWORD.png"
+  },
+  {
+    "TipTags": "CLAYMORE",
+    "Type": "Advantages",
+    "Description": "双手剑",
+    "IconPath": "static/images/StygianIcon/CLAYMORE.png"
+  },
+  {
+    "TipTags": "POLEARM",
+    "Type": "Advantages",
+    "Description": "长柄",
+    "IconPath": "static/images/StygianIcon/POLEARM.png"
+  },
+  {
+    "TipTags": "CATALYST",
+    "Type": "Advantages",
+    "Description": "法器",
+    "IconPath": "static/images/StygianIcon/CATALYST.png"
+  },
+  {
+    "TipTags": "STELLAR_REAC",
+    "Type": "Advantages",
+    "Description": "星烁反应",
+    "IconPath": "static/images/StygianIcon/STELLAR_REAC.png"
+  }
+]

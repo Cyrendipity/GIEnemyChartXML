@@ -130,7 +130,7 @@
 	<mx:Image source="Image23.png" x="1248" y="598" width="168" height="170"/>
 	<mx:Image source="Image24.png" x="1248" y="822" width="168" height="170"/>
 	<mx:Image source="Image25.png" x="576" y="1046" width="168" height="170"/>
-	<mx:Text styleName="textStyle10" x="1408" y="1120" width="448" alpha="0.9" text="锚定者拥有隐性「麻痹值」，上限90点(「奋勇」状态45点)，当锚定者受到无附着雷/n单位雷/星超导雷伤害时，麻痹值增加0.8/2n/10点。当麻痹值达上限时，会麻痹并中断当前动作，随后清空并重置「酒酣仗胆」饮用CD。"/>
+	<mx:Text styleName="textStyle10" x="1408" y="1120" width="448" alpha="0.9" text="锚定者拥有隐性「麻痹值」，上限450点(「奋勇」状态225点)，当锚定者受到雷元素伤害时，增量规则等同于削减的豪意值。当麻痹值达上限时，会麻痹并中断当前动作，随后清空并重置「酒酣仗胆」饮用CD。"/>
 	<mx:Text styleName="textStyle12" x="1408" y="1056" width="448" text="海暴厄霆-天赋"/>
 	<mx:Image source="Image26.png" x="1248" y="1046" width="168" height="170"/>
 </mx:Application>

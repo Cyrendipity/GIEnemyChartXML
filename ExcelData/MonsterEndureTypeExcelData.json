@@ -1,0 +1,146 @@
+[
+  {
+    "EndureType": "Default",
+    "Endurance": 100,
+    "EnduranceCoef": 1,
+    "GaugeLength": 100,
+    "RecoverTime": 2,
+    "WaneSpeed": 10
+  },
+  {
+    "EndureType": "Avatar_Sword",
+    "Endurance": 100,
+    "EnduranceCoef": 1,
+    "GaugeLength": 100,
+    "RecoverTime": 2,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Avatar_Pole",
+    "Endurance": 100,
+    "EnduranceCoef": 1,
+    "GaugeLength": 100,
+    "RecoverTime": 2,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Avatar_Claymore",
+    "Endurance": 100,
+    "EnduranceCoef": 1,
+    "GaugeLength": 100,
+    "RecoverTime": 2,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Avatar_Bow",
+    "Endurance": 50,
+    "EnduranceCoef": 1,
+    "GaugeLength": 50,
+    "RecoverTime": 3,
+    "WaneSpeed": 3
+  },
+  {
+    "EndureType": "Avatar_Catalyst",
+    "Endurance": 50,
+    "EnduranceCoef": 1,
+    "GaugeLength": 50,
+    "RecoverTime": 3,
+    "WaneSpeed": 3
+  },
+  {
+    "EndureType": "Monster_Slime",
+    "Endurance": 20,
+    "EnduranceCoef": 1.5,
+    "GaugeLength": 30,
+    "RecoverTime": 5,
+    "WaneSpeed": 2
+  },
+  {
+    "EndureType": "Monster_Minion",
+    "Endurance": 50,
+    "EnduranceCoef": 1.2,
+    "GaugeLength": 60,
+    "RecoverTime": 5,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Monster_Grunt_Human",
+    "Endurance": 100,
+    "EnduranceCoef": 1,
+    "GaugeLength": 100,
+    "RecoverTime": 3,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Monster_Grunt_Other",
+    "Endurance": 150,
+    "EnduranceCoef": 0.8,
+    "GaugeLength": 120,
+    "RecoverTime": 3,
+    "WaneSpeed": 5
+  },
+  {
+    "EndureType": "Monster_Demiboss_Humanoid",
+    "Endurance": 210,
+    "EnduranceCoef": 1,
+    "GaugeLength": 210,
+    "RecoverTime": 2,
+    "WaneSpeed": 20
+  },
+  {
+    "EndureType": "Monster_Demiboss_Other",
+    "Endurance": 400,
+    "EnduranceCoef": 0.7,
+    "GaugeLength": 280,
+    "RecoverTime": 2,
+    "WaneSpeed": 20
+  },
+  {
+    "EndureType": "Monster_Boss_Other",
+    "Endurance": 4000,
+    "EnduranceCoef": 0.5,
+    "GaugeLength": 2000,
+    "RecoverTime": 0,
+    "WaneSpeed": 100
+  },
+  {
+    "EndureType": "Monster_Tartaglia",
+    "Endurance": 500,
+    "EnduranceCoef": 1,
+    "GaugeLength": 500,
+    "RecoverTime": 99999,
+    "WaneSpeed": 0
+  },
+  {
+    "EndureType": "Monster_Shougun",
+    "Endurance": 390,
+    "EnduranceCoef": 1,
+    "GaugeLength": 390,
+    "RecoverTime": 99999,
+    "WaneSpeed": 13
+  },
+  {
+    "EndureType": "Monster_Fungus_Battle",
+    "Endurance": 600,
+    "EnduranceCoef": 1,
+    "GaugeLength": 600,
+    "RecoverTime": 1,
+    "WaneSpeed": 200
+  },
+  {
+    "EndureType": "Monster_Boss_Humanoid",
+    "Endurance": 4000,
+    "EnduranceCoef": 0.5,
+    "GaugeLength": 2000,
+    "RecoverTime": 0,
+    "WaneSpeed": 100
+  },
+  {
+    "EndureType": "Monster_Boss_Beyond",
+    "Endurance": 99999990,
+    "EnduranceCoef": 0.1,
+    "GaugeLength": 9999999,
+    "RecoverTime": 0,
+    "WaneSpeed": 1000000
+  }
+]

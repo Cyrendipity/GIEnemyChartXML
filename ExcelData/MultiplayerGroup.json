@@ -1,0 +1,46 @@
+[
+  {
+    "MultiplayerGroup": 1,
+    "DisplayName": "普通"
+  },
+  {
+    "MultiplayerGroup": 201,
+    "DisplayName": "秘境"
+  },
+  {
+    "MultiplayerGroup": 101,
+    "DisplayName": "雪山急冻树"
+  },
+  {
+    "MultiplayerGroup": 102,
+    "DisplayName": "机关棋谭"
+  },
+  {
+    "MultiplayerGroup": 103,
+    "DisplayName": "周本"
+  },
+  {
+    "MultiplayerGroup": 104,
+    "DisplayName": "正机之神"
+  },
+  {
+    "MultiplayerGroup": 105,
+    "DisplayName": "神秘大丘"
+  },
+  {
+    "MultiplayerGroup": 106,
+    "DisplayName": "殊形之龙"
+  },
+  {
+    "MultiplayerGroup": 107,
+    "DisplayName": "千星奇域"
+  },
+  {
+    "MultiplayerGroup": 108,
+    "DisplayName": "幽境危战"
+  },
+  {
+    "MultiplayerGroup": 109,
+    "DisplayName": "幽境危战-龟"
+  }
+]

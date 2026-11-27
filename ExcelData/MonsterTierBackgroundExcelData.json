@@ -1,0 +1,58 @@
+[
+  {
+    "Tier": "None",
+    "NameColor": "#4C4C4C",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg0.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Common",
+    "NameColor": "#2A9072",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg2.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Elite",
+    "NameColor": "#5180CC",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg3.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Boss",
+    "NameColor": "#A256E0",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg4.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Weekly",
+    "NameColor": "#BC6932",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg5.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Animal",
+    "NameColor": "#72778B",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg1.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  },
+  {
+    "Tier": "Leyline",
+    "NameColor": "#BB5858",
+    "BgPath": "static/images/MonsterBg/UI_Frm_UGC_ItemTips_P_Bg105.png",
+    "BgAlpha": 0.25,
+    "BgSize": 1.4,
+    "NameFontSize": 13
+  }
+]

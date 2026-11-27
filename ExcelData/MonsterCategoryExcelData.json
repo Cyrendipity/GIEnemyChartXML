@@ -1,0 +1,62 @@
+[
+  {
+    "Category": "Abyss",
+    "DisplayName": "深渊"
+  },
+  {
+    "Category": "Automatons",
+    "DisplayName": "自律机关"
+  },
+  {
+    "Category": "ElementalLifeforms",
+    "DisplayName": "元素生命"
+  },
+  {
+    "Category": "EnemiesOfNote",
+    "DisplayName": "值得铭记的强敌"
+  },
+  {
+    "Category": "Fatui",
+    "DisplayName": "愚人众"
+  },
+  {
+    "Category": "Hilichurls",
+    "DisplayName": "丘丘人"
+  },
+  {
+    "Category": "MysticalBeasts",
+    "DisplayName": "异种魔兽"
+  },
+  {
+    "Category": "OtherHumanFactions",
+    "DisplayName": "人类势力"
+  },
+  {
+    "Category": "Legends",
+    "DisplayName": "地方传奇"
+  },
+  {
+    "Category": "Veterans",
+    "DisplayName": "历经百战"
+  },
+  {
+    "Category": "NonCategorized",
+    "DisplayName": "无分类"
+  },
+  {
+    "Category": "Animals",
+    "DisplayName": "动物"
+  },
+  {
+    "Category": "Others",
+    "DisplayName": "其他"
+  },
+  {
+    "Category": "LeylineChallenge",
+    "DisplayName": "幽境危战"
+  },
+  {
+    "Category": "ThirdPersonShooting",
+    "DisplayName": "第三人称射击"
+  }
+]
