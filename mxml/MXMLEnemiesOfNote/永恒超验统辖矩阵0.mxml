@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mx:Application xmlns:mx="http://www.adobe.com/2006/mxml" width="1920" height="1280" layout="absolute">
+	<mx:Style>
+		.textStyle {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:48;
+			color:#FFFFFF;
+		}
+		.textStyle2 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:32;
+			color:#FFFFFF;
+		}
+		.textStyle3 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:32;
+			color:#FFFFFF;
+		}
+		.textStyle4 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:20;
+			color:#FFFFFF;
+		}
+		.textStyle5 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:24;
+			color:#998455;
+		}
+		.textStyle6 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:30;
+			color:#FFFFFF;
+		}
+		.textStyle7 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle8 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle9 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle10 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:40;
+			color:#FFFFFF;
+		}
+		.textStyle11 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:50;
+			color:#FFFFFF;
+		}
+		.textStyle12 {
+			fontFamily:SDK_SC_Web-Regular;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle13 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:40;
+			color:#E3D2C4;
+		}
+		.textStyle14 {
+			fontFamily:SDK_SC_Web-Regular;
+			fontSize:20;
+			color:#E3D2C4;
+		}
+	</mx:Style>
+	<mx:Image source="Image.png" x="0" y="1080" width="1920" height="200"/>
+	<mx:Image source="Image2.png" x="0" y="0" width="1920" height="1080"/>
+	<mx:Image source="Image3.png" x="725" y="196" width="987" height="956"/>
+	<mx:Image source="Image4.png" x="0" y="0" width="426" height="426"/>
+	<mx:Text styleName="textStyle" x="576" y="64" width="522" text="全技能一图流"/>
+	<mx:Text styleName="textStyle2" x="64" y="832" width="305" alpha="0.9" text="抗性数据(单位%)"/>
+	<mx:Text styleName="textStyle3" x="64" y="672" width="352" text="HP: 4897238 (132.0F)"/>
+	<mx:Text styleName="textStyle4" x="64" y="640" width="305" alpha="0.75" text="周本-普通形态 Lv.90 Data"/>
+	<mx:Text styleName="textStyle3" x="64" y="720" width="375" text="ATK: 22838 (12.0B2)"/>
+	<mx:Text styleName="textStyle3" x="64" y="768" width="375" text="Wt/Ed: 20000/4000"/>
+	<mx:Image source="Image5.png" x="64" y="877" width="484" height="124"/>
+	<mx:Text styleName="textStyle5" x="896" y="64" width="228" text="制图@Csxylic米游社"/>
+	<mx:Text styleName="textStyle6" x="1391" y="64" width="466" alpha="0.5" text="元素能量：NA"/>
+	<mx:Text styleName="textStyle7" x="1408" y="224" width="448" alpha="0.9" text="永恒矩阵释放源质射线，造成50%伤害，接着起手唤出狭间界隙，造成50%伤害。"/>
+	<mx:Text styleName="textStyle7" x="1408" y="448" width="448" alpha="0.9" text="永恒矩阵释放大量源光弹幕，随后朝玩家轰击，均造成33%伤害。"/>
+	<mx:Text styleName="textStyle7" x="1408" y="672" width="448" alpha="0.9" text="永恒矩阵的场地会持续有源光光束坠落，造成33%伤害，在爆发技能绘制期间，源光光束会以7个一排的形式出现。"/>
+	<mx:Text styleName="textStyle7" x="1408" y="896" width="448" alpha="0.9" text="永恒矩阵移至场地中央，在自己朝向的右上、左上、左下、右下召唤4个空间裂隙，随后裂隙依次迸发遍历地波，触碰造成150%伤害(闪避帧无效)，在四个裂隙都迸发后，永恒矩阵将在中央进行法光众照，造成100%伤害。可通过裂隙躲避地波伤害。技能期间全抗+80%。"/>
+	<mx:Text styleName="textStyle7" x="736" y="224" width="448" alpha="0.9" text="永恒矩阵使用光灵剑进行3段普攻攻击，依次造成33%,33%,50%伤害。"/>
+	<mx:Text styleName="textStyle7" x="736" y="448" width="448" alpha="0.9" text="永恒矩阵设下界隙，出现的瞬间造成33%伤害，并滞留3s，期间持续造成10%伤害；会以1x6或3x3的方式放置界隙，极易后接「敕辉谱魂萤」。"/>
+	<mx:Text styleName="textStyle7" x="736" y="672" width="448" alpha="0.9" text="永恒矩阵抬手，释放源光爆摄，对远近范围内的敌方依次造成50%伤害。"/>
+	<mx:Text styleName="textStyle7" x="736" y="896" width="448" alpha="0.9" text="永恒矩阵在周身凝成3个绕自身旋转的源光激光，接触持续造成50%伤害；10s后收起激光，并将这些光束压成纯晶，紧接着纯晶绽破，造成100%伤害。"/>
+	<mx:Text styleName="textStyle7" x="736" y="1152" width="1024" alpha="0.9" text="永恒矩阵移动到空中，产生一段气浪击飞玩家，同时将准备蓄力；蓄力时，永恒矩阵在地上读取原初匙案，在图案的交点处，会出现3枚光塑立方，破坏所有立方即可中断读取；读取过程持续20s，读取完毕后，将启动协议直接秒杀前台，并同时对后台造成60%生命值的伤害。"/>
+	<mx:Text styleName="textStyle8" x="64" y="1068" width="448" alpha="0.75" text="光塑立方：总量100，受到元素攻击后，会根据元素的量积攒15n%或3%值，全部破坏后即可阻止永恒矩阵大招的施放；摧毁时，恢复全队16.7%的生命值和33.4%的元素能量与特殊能量。"/>
+	<mx:Image source="Image6.png" x="64" y="1001" width="484" height="60"/>
+	<mx:Text styleName="textStyle9" x="0" y="958" width="64" text="正常"/>
+	<mx:Text styleName="textStyle9" x="0" y="1018" width="64" text="四隅"/>
+	<mx:Image source="Image7.png" x="64" y="64" width="256" height="256"/>
+	<mx:Image source="Image8.png" x="1268" y="395" width="128" height="128"/>
+	<mx:Image source="Image9.png" x="596" y="1099" width="128" height="128"/>
+	<mx:Image source="Image10.png" x="1268" y="619" width="128" height="128"/>
+	<mx:Image source="Image11.png" x="596" y="843" width="128" height="128"/>
+	<mx:Image source="Image12.png" x="1268" y="843" width="128" height="128"/>
+	<mx:Image source="Image13.png" x="596" y="619" width="128" height="128"/>
+	<mx:Image source="Image14.png" x="1268" y="171" width="128" height="128"/>
+	<mx:Image source="Image15.png" x="596" y="395" width="128" height="128"/>
+	<mx:Image source="Image16.png" x="596" y="171" width="128" height="128"/>
+	<mx:Image source="Image17.png" x="1248" y="150" width="168" height="170"/>
+	<mx:Image source="Image18.png" x="1248" y="374" width="168" height="170"/>
+	<mx:Image source="Image19.png" x="1248" y="598" width="168" height="170"/>
+	<mx:Image source="Image20.png" x="1248" y="822" width="168" height="170"/>
+	<mx:Image source="Image21.png" x="576" y="150" width="168" height="170"/>
+	<mx:Image source="Image22.png" x="576" y="374" width="168" height="170"/>
+	<mx:Image source="Image23.png" x="576" y="598" width="168" height="170"/>
+	<mx:Image source="Image24.png" x="576" y="822" width="168" height="170"/>
+	<mx:Image source="Image25.png" x="576" y="1078" width="168" height="170"/>
+	<mx:Text styleName="textStyle10" x="736" y="160" width="448" text="诏曦裁三式-输出"/>
+	<mx:Text styleName="textStyle10" x="1408" y="160" width="448" text="令苍判玄界-远程"/>
+	<mx:Text styleName="textStyle10" x="1408" y="384" width="448" text="敕辉谱魂萤-远程"/>
+	<mx:Text styleName="textStyle10" x="1408" y="608" width="448" text="降晖零如雨-天赋"/>
+	<mx:Text styleName="textStyle10" x="1408" y="832" width="448" text="宣拟四隅镇-猛攻"/>
+	<mx:Text styleName="textStyle10" x="736" y="384" width="448" text="构拟方暗域-妨害"/>
+	<mx:Text styleName="textStyle10" x="736" y="832" width="448" text="周拟源冠册-猛攻"/>
+	<mx:Text styleName="textStyle10" x="736" y="608" width="448" text="命光释纯芒-输出"/>
+	<mx:Text styleName="textStyle10" x="736" y="1088" width="448" text="太初有本道-爆发"/>
+	<mx:Text styleName="textStyle11" x="64" y="384" width="500" text="永恒超验统辖矩阵"/>
+	<mx:Text styleName="textStyle12" x="64" y="448" width="395" alpha="0.75" text="Matrix of Eternally Transcendent Algorithms"/>
+	<mx:Text styleName="textStyle13" x="64" y="512" width="305" text="「全域监护者」"/>
+	<mx:Text styleName="textStyle14" x="64" y="555" width="424" alpha="0.75" text="Totalitarian Regulatory Overseer Network"/>
+</mx:Application>

@@ -210,7 +210,7 @@
 		</RichText>
 		<RichText x="66" y="1200" width="470" height="78" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
 			<content>
-				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffff">图腾石碑：<span color="#bfbfff">24虚界</span><span>盾，破盾后破坏，并恢复全队100点元素能量及特殊能量；一共有3个，全部击败后可令古斯托特主瘫痪15s并扣除古斯托特</span><span color="#ffdfbf">10%</span><span>生命值。<br/>虚界护罩：成功破除后扣除古斯托特</span><span color="#ffdfbf">10%</span><span>生命值。</span></p>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffff">图腾石碑：<span color="#bfbfff">24虚界</span><span>盾，破盾后破坏，并恢复全队100点元素能量及特殊能量；一共有3个，全部破坏后可令古斯托特瘫痪</span><span color="#ffdfbf">15s</span><span>并扣除古斯托特</span><span color="#ffdfbf">10%</span><span>生命值。<br/>虚界护罩：成功破除后扣除古斯托特</span><span color="#ffdfbf">10%</span><span>生命值。</span></p>
 			</content>
 		</RichText>
 		<RichText x="1474" y="735" width="497" height="114" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">

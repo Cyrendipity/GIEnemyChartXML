@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mx:Application xmlns:mx="http://www.adobe.com/2006/mxml" width="1920" height="1344" layout="absolute">
+	<mx:Style>
+		.textStyle {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:50;
+			color:#FFFFFF;
+		}
+		.textStyle2 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:48;
+			color:#FFFFFF;
+		}
+		.textStyle3 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:32;
+			color:#FFFFFF;
+		}
+		.textStyle4 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:32;
+			color:#FFFFFF;
+		}
+		.textStyle5 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:20;
+			color:#FFFFFF;
+		}
+		.textStyle6 {
+			fontFamily:SDK_SC_Web-Regular;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle7 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:24;
+			color:#9A8456;
+		}
+		.textStyle8 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:30;
+			color:#FFFFFF;
+		}
+		.textStyle9 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle10 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle11 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:16;
+			color:#FFFFBF;
+		}
+		.textStyle12 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:40;
+			color:#FFFFFF;
+		}
+		.textStyle13 {
+			fontFamily:TsangerYuYangT-W04;
+			fontSize:40;
+			color:#E3D2C4;
+		}
+		.textStyle14 {
+			fontFamily:SDK_SC_Web-Regular;
+			fontSize:20;
+			color:#E3D2C4;
+		}
+	</mx:Style>
+	<mx:Image source="Image.png" x="0" y="1080" width="1920" height="264"/>
+	<mx:Image source="Image2.png" x="0" y="0" width="1920" height="1080"/>
+	<mx:Image source="Image3.png" x="724" y="320" width="987" height="956"/>
+	<mx:Image source="Image4.png" x="0" y="55" width="426" height="468"/>
+	<mx:Text styleName="textStyle" x="64" y="480" width="500" text="永恒超验统辖矩阵"/>
+	<mx:Text styleName="textStyle2" x="576" y="64" width="522" text="全技能一图流"/>
+	<mx:Text styleName="textStyle3" x="64" y="928" width="305" alpha="0.9" text="抗性数据(单位%)"/>
+	<mx:Text styleName="textStyle4" x="64" y="768" width="425" text="HP: 17050656 (210.0F)"/>
+	<mx:Text styleName="textStyle5" x="64" y="736" width="305" alpha="0.75" text="周本-追加「理」 Lv.120 Data"/>
+	<mx:Text styleName="textStyle4" x="64" y="816" width="375" text="ATK: 13736 (4.55B2)"/>
+	<mx:Text styleName="textStyle4" x="64" y="864" width="375" text="Wt/Ed: 20000/4000"/>
+	<mx:Text styleName="textStyle6" x="64" y="544" width="395" alpha="0.75" text="Matrix of Eternally Transcendent Algorithms"/>
+	<mx:Image source="Image5.png" x="64" y="973" width="484" height="124"/>
+	<mx:Text styleName="textStyle7" x="896" y="64" width="228" text="制图@Csxylic米游社"/>
+	<mx:Text styleName="textStyle8" x="1391" y="64" width="466" alpha="0.5" text="元素能量：NA"/>
+	<mx:Text styleName="textStyle9" x="1408" y="992" width="448" alpha="0.9" text="「赐尔晦星愿」期间，场地内将不断出现互为对映体的理之造物。击败每只可充能T键护罩2.5%。"/>
+	<mx:Text styleName="textStyle9" x="736" y="224" width="448" alpha="0.9" text="永恒矩阵捏碎一颗脉冲星，令巨量的天陨自穹天坠落，造成33%伤害，持续整场战斗。"/>
+	<mx:Text styleName="textStyle9" x="736" y="480" width="448" alpha="0.9" text="永恒矩阵使用判罚之楔，将「瓦沙嘉」的灵魂封印，并禁用角色的元素战技、元素爆发及切换角色。技能期间会使全队角色每秒流失5%生命值。若20s内未解封，则会使全队倒下。"/>
+	<mx:Text styleName="textStyle9" x="736" y="992" width="448" alpha="0.9" text="永恒矩阵在战斗中分三次召唤不同的行星朝场地进行轰击，若未被T键护罩庇护，则会使全队倒下。"/>
+	<mx:Text styleName="textStyle10" x="64" y="1104" width="448" alpha="0.75" text="本体无法被攻击命中。"/>
+	<mx:Text styleName="textStyle11" x="736" y="1152" width="448" alpha="0.75" text="理之造物·近战：生命值89131(1.1F)，攻击力3019(1.0B2)，会进行3段普通攻击，依次造成25%,25%,50%攻击力的伤害，1段旋转攻击，造成33%,33%,34%攻击力的伤害，以及冲击，造成75%攻击力的伤害。判罚之楔：封印「瓦沙嘉」的装置，受到7次攻击后破坏；被命中时，使角色失去14.3%生命值。"/>
+	<mx:Text styleName="textStyle11" x="1408" y="1152" width="448" alpha="0.75" text="理之造物·远程：(弃用) 生命值89131(1.1F)，攻击力3019(1.0B2)，会进行远程光束攻击，造成50%攻击力的伤害。判罚之钉：生命值210000(固定)，持续存在，在击破之后，为T键护罩充能34%。"/>
+	<mx:Image source="Image6.png" x="64" y="160" width="256" height="256"/>
+	<mx:Text styleName="textStyle12" x="1408" y="928" width="448" text="理镜映对衍-天赋"/>
+	<mx:Text styleName="textStyle12" x="736" y="160" width="448" text="铸烬骸落雨-持续"/>
+	<mx:Text styleName="textStyle12" x="736" y="416" width="448" text="赉尔锢魂息-妨害"/>
+	<mx:Text styleName="textStyle12" x="736" y="928" width="448" text="典拟三辰降-爆发"/>
+	<mx:Image source="Image7.png" x="1268" y="939" width="128" height="128"/>
+	<mx:Image source="Image8.png" x="596" y="427" width="128" height="128"/>
+	<mx:Image source="Image9.png" x="596" y="939" width="128" height="128"/>
+	<mx:Image source="Image10.png" x="596" y="171" width="128" height="128"/>
+	<mx:Text styleName="textStyle9" x="736" y="736" width="448" alpha="0.9" text="永恒矩阵怀抱黑洞，将其布在场地内，必有一个黑洞出现在玩家旁边，其余2枚随机分布；黑洞持续造成10%伤害，并在消散后爆炸，造成33%伤害。"/>
+	<mx:Text styleName="textStyle12" x="736" y="672" width="448" text="塑尔坼冥渊-限制"/>
+	<mx:Image source="Image11.png" x="596" y="683" width="128" height="128"/>
+	<mx:Image source="Image12.png" x="576" y="662" width="168" height="170"/>
+	<mx:Text styleName="textStyle9" x="1408" y="736" width="448" alpha="0.9" text="永恒矩阵令场地降下3枚小型判罚之钉，呈三角形排布；钉子落地时造成15%伤害，此后每3s发射一次冲击波，造成10%伤害。"/>
+	<mx:Text styleName="textStyle12" x="1408" y="672" width="448" text="钤雷楔震野-试炼"/>
+	<mx:Image source="Image13.png" x="1268" y="683" width="128" height="128"/>
+	<mx:Image source="Image14.png" x="1248" y="662" width="168" height="170"/>
+	<mx:Text styleName="textStyle9" x="1408" y="224" width="448" alpha="0.9" text="永恒矩阵将一颗残星搓碎成6枚「星辰」连成一线，26s后剩余的「星辰」会径直朝玩家飞来，每颗造成33%伤害。安娜斯塔夏的重击可击落「星辰」。再次施放时，蓄力时间大幅缩短至6s。"/>
+	<mx:Text styleName="textStyle12" x="1408" y="160" width="448" text="锡尔翳星海-远程"/>
+	<mx:Image source="Image15.png" x="1268" y="171" width="128" height="128"/>
+	<mx:Image source="Image16.png" x="1248" y="150" width="168" height="170"/>
+	<mx:Text styleName="textStyle9" x="1408" y="480" width="448" alpha="0.9" text="永恒矩阵令万千星轨外的棱晶如雨点般落下，每颗造成15%伤害。"/>
+	<mx:Text styleName="textStyle12" x="1408" y="416" width="448" text="赐尔晦星愿-远程"/>
+	<mx:Image source="Image17.png" x="1268" y="427" width="128" height="128"/>
+	<mx:Image source="Image18.png" x="1248" y="406" width="168" height="170"/>
+	<mx:Image source="Image19.png" x="1248" y="918" width="168" height="170"/>
+	<mx:Image source="Image20.png" x="576" y="150" width="168" height="170"/>
+	<mx:Image source="Image21.png" x="576" y="406" width="168" height="170"/>
+	<mx:Image source="Image22.png" x="576" y="918" width="168" height="170"/>
+	<mx:Text styleName="textStyle13" x="64" y="608" width="305" text="「全域监护者」"/>
+	<mx:Text styleName="textStyle14" x="64" y="651" width="424" alpha="0.75" text="Totalitarian Regulatory Overseer Network"/>
+</mx:Application>

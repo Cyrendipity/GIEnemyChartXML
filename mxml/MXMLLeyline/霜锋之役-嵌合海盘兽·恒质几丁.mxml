@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mx:Application xmlns:mx="http://www.adobe.com/2006/mxml" width="2048" height="1080" layout="absolute">
+	<mx:Style>
+		Label {
+			fontFamily:MiSans-Bold;
+			fontSize:300;
+			color:#FFFFFF;
+		}
+		.textStyle {
+			fontFamily:MiSans-Bold;
+			fontSize:80;
+			color:#FFFFFF;
+		}
+		.textStyle2 {
+			fontSize:48;
+			color:#FFFFFF;
+		}
+		.textStyle3 {
+			fontFamily:MiSans-Bold;
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle4 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#FFCC99;
+		}
+		.textStyle5 {
+			fontFamily:MiSans-Bold;
+			fontSize:36;
+			color:#FFFFFF;
+		}
+		.textStyle6 {
+			fontFamily:MiSans-Bold;
+			fontSize:28;
+			color:#FFFFFF;
+		}
+		.textStyle7 {
+			fontFamily:MiSans-Bold;
+			fontSize:25;
+			color:#FFFFFF;
+		}
+		.textStyle8 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle9 {
+			fontFamily:SDK_SC_Web-Regular;
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle10 {
+			fontFamily:MiSans-Bold;
+			fontSize:20;
+			color:#FFFFFF;
+		}
+		.textStyle11 {
+			fontFamily:MiSans-Bold;
+			fontSize:13;
+			color:#B9B9B9;
+		}
+		.textStyle12 {
+			fontFamily:MiSans-Bold;
+			fontSize:13;
+			color:#BABABA;
+		}
+		.textStyle13 {
+			fontFamily:MiSans-Bold;
+			fontSize:13;
+			color:#B8B8B8;
+		}
+		.textStyle14 {
+			fontFamily:TsangerYuYangT-W03;
+			fontSize:16;
+			color:#FFFFFF;
+		}
+		.textStyle15 {
+			fontFamily:RTWSYueRoudGoG0v1-Regular;
+			fontSize:24;
+			color:#2686A2;
+		}
+		.textStyle16 {
+			fontSize:24;
+			color:#FFFFFF;
+		}
+		.textStyle17 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#AFE0E9;
+		}
+		.textStyle18 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#99FFFF;
+		}
+		.textStyle19 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#FF4C4C;
+		}
+		.textStyle20 {
+			fontFamily:MiSans-Bold;
+			fontSize:16;
+			color:#99FF99;
+		}
+	</mx:Style>
+	<mx:Image source="Image.png" x="1920" y="0" width="1920" height="1080"/>
+	<mx:Image source="Image2.png" x="0" y="0" width="1920" height="1080"/>
+	<mx:Text styleName="textStyle" x="535" y="33" width="824" text="嵌合海盘兽·恒质几丁"/>
+	<mx:Image source="Image3.png" x="627" y="114" width="666" height="604"/>
+	<mx:Text styleName="textStyle2" x="1462" y="160" width="522" text="技能变化 ◆"/>
+	<mx:Text id="抗性数据◆" styleName="textStyle2" x="64" y="160" width="522" text="◆ 抗性数据 (单位%)"/>
+	<mx:Text styleName="textStyle2" x="64" y="672" width="522" text="◆ 机制数据"/>
+	<mx:Text styleName="textStyle3" x="1504" y="64" width="480" alpha="0.5" text="WP[66,33,0]Energy Drop"/>
+	<mx:Text styleName="textStyle4" x="800" y="992" width="160" alpha="0.6" text="Base HP：46.347F"/>
+	<mx:Text styleName="textStyle4" x="960" y="992" width="160" alpha="0.6" text="Base ATK：4.5B2"/>
+	<mx:Text styleName="textStyle5" x="608" y="672" width="64" alpha="0.6" text="HP"/>
+	<mx:Text styleName="textStyle6" x="608" y="751" width="80" alpha="0.6" text="ATK"/>
+	<mx:Text styleName="textStyle7" x="640" y="704" width="160" text="2063380"/>
+	<mx:Text styleName="textStyle7" x="640" y="768" width="160" text="8564"/>
+	<mx:Text styleName="textStyle7" x="960" y="768" width="160" text="12195"/>
+	<mx:Text styleName="textStyle7" x="800" y="768" width="160" text="11080"/>
+	<mx:Text styleName="textStyle7" x="800" y="704" width="160" text="10281600"/>
+	<mx:Text styleName="textStyle7" x="960" y="704" width="160" text="12780284"/>
+	<mx:Text styleName="textStyle8" x="666" y="619" width="108" text="困难 - N3Lv.90"/>
+	<mx:Text styleName="textStyle8" x="826" y="619" width="108" text="险恶 - N4Lv.100"/>
+	<mx:Text styleName="textStyle8" x="987" y="619" width="108" text="无畏 - N5Lv.105"/>
+	<mx:Text styleName="textStyle9" x="586" y="128" width="719" alpha="0.75" text="Chimeric Shellspinner: Immutable Chitin"/>
+	<mx:Text styleName="textStyle10" x="64" y="736" width="198" text="怒意："/>
+	<mx:Text styleName="textStyle11" x="640" y="736" width="160" alpha="0.6" text="× 1.2"/>
+	<mx:Text styleName="textStyle12" x="800" y="736" width="160" alpha="0.6" text="× 4.0"/>
+	<mx:Text styleName="textStyle13" x="960" y="736" width="160" alpha="0.6" text="× 4.3"/>
+	<mx:Text styleName="textStyle7" x="1120" y="768" width="160" text="13062"/>
+	<mx:Text styleName="textStyle7" x="1120" y="704" width="160" text="37738912"/>
+	<mx:Text styleName="textStyle8" x="1147" y="619" width="108" text="绝境 - N6Lv.110"/>
+	<mx:Text styleName="textStyle13" x="1120" y="736" width="160" alpha="0.6" text="× 11.6"/>
+	<mx:Text styleName="textStyle14" x="64" y="762" width="512" alpha="0.9" text="平静状态下上限30点，受到任意伤害时，怒意增加2点，满后转为浮躁并清空怒意条，重置上限为72点，满后施放旋转攻击，结束后进入愠怒状态，火元素和冰元素抗性降低50%，其他抗性降低30%。怒意会将在40s内消耗完毕，当耗尽时，跳回中心才能回到平静态。受「星烁反应」影响，旋转攻击将提前暂停并进入愠怒状态，同时损失5%生命值并掉落火与冰的元素微粒各3枚。冰棺厚度翻倍，为40冻盾。(N5) 平静状态下的怒意上限变为80点，浮躁状态下的怒意上限变为240点，愠怒状态的持续时间减少至30s；受到任意伤害/冰元素伤/星烁冰伤时，怒意增加1/3/10点。"/>
+	<mx:Text styleName="textStyle15" x="64" y="64" width="228" text="制图@Csxylic米游社"/>
+	<mx:Text styleName="textStyle3" x="64" y="336" width="64" text="正常"/>
+	<mx:Text styleName="textStyle3" x="64" y="396" width="64" text="愠怒"/>
+	<mx:Text styleName="textStyle16" x="64" y="451" width="64" text="正常(N5)"/>
+	<mx:Text styleName="textStyle17" x="640" y="938" width="128" alpha="0.6" text="Stellar Reaction Adv."/>
+	<mx:Image source="Image4.png" x="656" y="848" width="96" height="96"/>
+	<mx:Image source="Image5.png" x="814" y="846" width="100" height="100"/>
+	<mx:Text styleName="textStyle18" x="800" y="938" width="128" alpha="0.6" text="Cryo Adv."/>
+	<mx:Text styleName="textStyle19" x="1152" y="938" width="128" alpha="0.6" text="Low-FreqDMG Dis."/>
+	<mx:Text styleName="textStyle20" x="960" y="938" width="128" alpha="0.6" text="High-Freq DMG Adv."/>
+	<mx:Image source="Image6.png" x="1166" y="846" width="100" height="100"/>
+	<mx:Image source="Image7.png" x="974" y="846" width="100" height="100"/>
+	<mx:Image source="Image8.png" x="128" y="256" width="484" height="124"/>
+	<mx:Image source="Image9.png" x="128" y="380" width="484" height="60"/>
+	<mx:Image source="Image10.png" x="128" y="440" width="484" height="60"/>
+	<mx:Text styleName="textStyle16" x="64" y="511" width="64" text="浮躁(N5)"/>
+	<mx:Text styleName="textStyle16" x="64" y="571" width="64" text="愠怒(N5)"/>
+	<mx:Image source="Image11.png" x="128" y="500" width="484" height="60"/>
+	<mx:Image source="Image12.png" x="128" y="560" width="484" height="60"/>
+	<mx:Label x="1544" y="288" alpha="0.3" text="暂无"/>
+</mx:Application>

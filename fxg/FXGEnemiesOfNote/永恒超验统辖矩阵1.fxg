@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Graphic version="2.0" xmlns="http://ns.adobe.com/fxg/2008" xmlns:d="http://ns.adobe.com/fxg/2008/dt" xmlns:fc="http://ns.adobe.com/flashcatalyst/2009"  viewHeight= "1504" viewWidth= "1920">
+	<Library>
+	</Library>
+
+	<Group d:userLabel="层_1" d:type="layer">
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_1.png')" x="0" y="1080" d:locked="true">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_3.png')" x="0" y="0" d:locked="true">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_4.png')" x="724" y="320" d:locked="true" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_5.png')" x="0" y="119" blendMode="normal">
+		</BitmapImage>
+		<RichText x="58" y="529" fontFamily="仓耳渔阳体 W04" fontSize="50" fontStyle="normal" fontWeight="normal" color="#ffffff" width="430" height="52" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="仓耳渔阳体 W04" fontSize="50" color="#ffffff">永恒超验统辖矩阵</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="570" y="48" fontFamily="仓耳渔阳体 W04" fontSize="48" fontStyle="normal" fontWeight="normal" color="#ffffff" width="318" height="51" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="仓耳渔阳体 W04" fontSize="48" color="#ffffff">全技能一图流</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="55" y="977" fontFamily="仓耳渔阳体 W04" fontSize="32" fontStyle="normal" fontWeight="normal" color="#ffffff" width="280" height="35" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W04" fontSize="32" color="#ffffff">抗性数据(单位%)</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="56" y="820" width="347" height="36" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="造字工房悦圆 G0v1 常规体" fontSize="32" color="#ffffff">HP: 4897238 <span color="#dddddd">(132.0F)</span></p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="57" y="787" fontFamily="造字工房悦圆 G0v1 常规体" fontSize="20" fontStyle="normal" fontWeight="normal" color="#ffffff" width="254" height="24" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="造字工房悦圆 G0v1 常规体" fontSize="20" color="#ffffff">周本-四执试炼 Lv.90 Data</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="58" y="868" width="326" height="36" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="造字工房悦圆 G0v1 常规体" fontSize="32" color="#ffffff">ATK: 22838<span color="#dddddd"> (12.0B2)</span></p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="57" y="917" fontFamily="造字工房悦圆 G0v1 常规体" fontSize="32" fontStyle="normal" fontWeight="normal" color="#ffffff" width="309" height="36" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="造字工房悦圆 G0v1 常规体" fontSize="32" color="#ffffff">Wt/Ed: 20000/4000</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="57" y="597" fontFamily="SDK_SC_Web" fontSize="16" fontStyle="italic" fontWeight="normal" color="#ffffff" width="388" height="21" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="SDK_SC_Web" fontSize="16" fontStyle="italic" color="#ffffff">Matrix of Eternally Transcendent Algorithms</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<Group d:userLabel="Group_1">
+			<RichText x="84" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#ff9999" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#ff9999">10</p>
+				</content>
+			</RichText>
+			<RichText x="144" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#7fbfff" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#7fbfff">10</p>
+				</content>
+			</RichText>
+			<RichText x="204" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#7fffd7" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#7fffd7">10</p>
+				</content>
+			</RichText>
+			<RichText x="264" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#ffacff" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#ffacff">10</p>
+				</content>
+			</RichText>
+			<RichText x="324" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#99ff86" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#99ff86">10</p>
+				</content>
+			</RichText>
+			<RichText x="384" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#99ffff" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#99ffff">10</p>
+				</content>
+			</RichText>
+			<RichText x="444" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#ffe599" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#ffe599">10</p>
+				</content>
+			</RichText>
+			<RichText x="504" y="1119" fontFamily="汉仪润圆-65W" fontSize="25" fontStyle="normal" fontWeight="normal" color="#ebe5d8" width="25" height="29" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+				<content>
+					<p textAlign="center" fontFamily="汉仪润圆-65W" fontSize="25" color="#ebe5d8">10</p>
+				</content>
+			</RichText>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_6.png')" x="64" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_7.png')" x="64" y="1101" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_8.png')" x="184" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_9.png')" x="364" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_10.png')" x="303" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_11.png')" x="244" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_12.png')" x="424" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_13.png')" x="124" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_14.png')" x="66" y="1037" blendMode="normal">
+			</BitmapImage>
+			<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_16.png')" x="486" y="1037">
+			</BitmapImage>
+		</Group>
+		<RichText x="899" y="62" fontFamily="造字工房悦圆 G0v1 常规体" fontSize="24" fontStyle="normal" fontWeight="normal" color="#9a8456" width="207" height="28" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="造字工房悦圆 G0v1 常规体" fontSize="24" color="#9a8456">制图@Csxylic米游社</p>
+			</content>
+		</RichText>
+		<RichText x="1659" y="48" fontFamily="造字工房悦圆 G0v1 常规体" fontSize="30" fontStyle="normal" fontWeight="normal" color="#ffffff" width="218" height="34" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.5019607843137255">
+			<content>
+				<p textAlign="right" fontFamily="造字工房悦圆 G0v1 常规体" fontSize="30" color="#ffffff">元素能量：NA</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="1410" y="223" width="427" height="229" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="24" fontWeight="bold" color="#ffffff">进行第二试炼：死之试炼。<br/>永恒矩阵首先将全队角色的生命值削减至<span color="#ffdfbf">0.5%</span><span>，并将其转为特殊的</span><span textDecoration="underline">「性命」</span><span>条，场地中央出现</span><span textDecoration="underline">草神之心</span><span>，周围不断出现攻击神之心的</span><span textDecoration="underline">死之造物</span><span>，以及灾厄之眼，造成</span><span color="#b8b8b8">33%</span><span>伤害。</span><span color="#ffff99">需击败14个造物方可通过</span><span>，同时</span><span color="#ccffbf">恢复全队生命值</span><span>并通过试炼。试炼结束后，使</span><span textDecoration="underline">试炼进度</span><span>-1。</span></p>
+			</content>
+		</RichText>
+		<RichText x="1410" y="575" width="442" height="258" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="24" fontWeight="bold" color="#ffffff">进行第四试炼：空之试炼。<br/>永恒矩阵<span color="#ffdfbf">清空玩家全部能量</span><span>，并将玩家抓入二维屏幕空间，进行</span><span fontFamily="HP Simplified Hans">Bullet Hell</span><span>，空间内有游离的小方块和带有激光的旋转大方块，触碰时会损失</span><span color="#ffdfbf">2%生命值</span><span>；</span><span color="#ffff99">需存活至少20s</span><span>，</span><span color="#ffdfbf">18s</span><span>后传送门出现可返回战场并完成试炼，若未进入传送门，则10s后会强制返回战场。试炼结束后，使</span><span textDecoration="underline">试炼进度</span><span>-1。</span></p>
+			</content>
+		</RichText>
+		<RichText x="738" y="223" width="441" height="200" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="24" fontWeight="bold" color="#ffffff">进行第一试炼：生之试炼。<br/>永恒矩阵在场地召唤<span textDecoration="underline">生之花</span><span>，击败生之花后会开护罩自保，同时召唤3个</span><span textDecoration="underline">生之造物·远程</span><span>和2个</span><span textDecoration="underline">生之造物·近战</span><span>，</span><span color="#ffff99">需在</span><span color="#ffb872">12s</span><span color="#ffff99">内同时击败这</span><span color="#ffb872">5</span><span color="#ffff99">个造物，击破生之花的护罩</span><span>，才算通过试炼，否则会复活。试炼结束后，使</span><span textDecoration="underline">试炼进度</span><span>-1。</span></p>
+			</content>
+		</RichText>
+		<RichText x="738" y="575" width="438" height="287" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="24" fontWeight="bold" color="#ffffff">进行第三试炼：时之试炼。<br/>永恒矩阵在场地召唤<span textDecoration="underline">时之沙</span><span>，时之沙会分3波生成</span><span textDecoration="underline">时间微粒</span><span>，第</span><span color="#ffdfbf">1</span><span>/</span><span color="#ffdfbf">2</span><span>/</span><span color="#ffdfbf">3</span><span>波生成</span><span color="#ffdfbf">2</span><span>/</span><span color="#ffdfbf">2</span><span>/</span><span color="#ffdfbf">3</span><span>个时间微粒，每波持续</span><span color="#ffdfbf">13s</span><span>/</span><span color="#ffdfbf">14s</span><span>/</span><span color="#ffdfbf">20s</span><span>，微粒在波次超时时会被其吸收，并给角色施加一层「末日时计」；场地内会不断出现时间紊流，造成</span><span color="#b8b8b8">33%</span><span>伤害并留下</span><span textDecoration="underline">滞域</span><span>；</span><span color="#ffff99">需阻止全部</span><span color="#ffb872">3</span><span color="#ffff99">波时之沙吸收时间微粒</span><span>才算作通过试炼。试炼结束后，使</span><span textDecoration="underline">试炼进度</span><span>-1。</span></p>
+			</content>
+		</RichText>
+		<RichText x="738" y="959" width="1109" height="172" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.9019607843137255">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="24" fontWeight="bold" color="#ffffff">低于<span color="#ffdfbf">50%生命值</span><span>时，永恒矩阵将立刻中断技能，并按</span><span color="#ffdfbf">生/死/时/空</span><span>的顺序展开试炼。若未能成功完成试炼，永恒矩阵根据玩家的试炼完成情况，从天上降下判罚之钉造成巨量伤害：<br/></span><span color="#ffebbf">生之试炼：</span><span>47s内未全部击败所有造物算失败；</span><span color="#ff9999">死之试炼：</span><span>47s内未完成守塔、神之心被毁均算失败；<br/></span><span color="#ebbfff">时之试炼：</span><span>时之沙有至少1波完成充能算失败；</span><span color="#ffccbf">空之试炼：</span><span>不存在试炼失败情况。<br/>生/死之试炼失败会直接</span><span color="#ffbfbf">秒杀</span><span>前台，并同时对后台造成</span><span color="#ffdfbf">80%生命值</span><span>的伤害；时之试炼失败除了会直接</span><span color="#ffbfbf">秒杀</span><span>前台，当「末日时计」层数为</span><span color="#ffdfbf">1</span><span>/</span><span color="#ffdfbf">2</span><span>/</span><span color="#ffdfbf">3</span><span>时，还会对后台造成</span><span color="#ffdfbf">0%</span><span>/</span><span color="#ffdfbf">20%</span><span>/</span><span color="#ffdfbf">80%生命值</span><span>的伤害。</span></p>
+			</content>
+		</RichText>
+		<RichText x="66" y="1168" width="433" height="58" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffff">试炼进度：机制盾，共4层，每经过一个试炼后-1层，全部经过后破坏并使永恒矩阵只留下<span color="#ffdfbf">10%</span><span>生命值，同时恢复全队全部的元素能量与特殊能量。</span></p>
+			</content>
+		</RichText>
+		<RichText x="738" y="1184" width="316" height="289" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffbf">生之花：<span color="#ffffff">继承永恒矩阵的</span><span color="#ffdfbf">10%的生命值和100%的攻击力</span><span color="#ffffff">，但</span><span color="#ffdfbf">防御力降低70%</span><span color="#ffffff">；会施放远程弹幕攻击，每枚造成</span><span color="#b8b8b8">33%</span><span color="#ffffff">攻击力的伤害，以及近战地槽攻击，造成</span><span color="#b8b8b8">50%</span><span color="#ffffff">攻击力的伤害。<br/><br/></span><span>草神之心：</span><span color="#ffffff">继承永恒矩阵的</span><span color="#ffdfbf">4%的生命值和攻击力</span><span color="#ffffff">，其上拥有进度条，上限</span><span color="#ffdfbf">100</span><span color="#ffffff">点，击败死之造物每个</span><span color="#ffdfbf">+7.5</span><span color="#ffffff">点，填满后试炼通过。<br/><br/></span><span>时之沙：</span><span color="#ffffff">其上拥有进度条，上限</span><span color="#ffdfbf">13</span><span color="#ffffff">/</span><span color="#ffdfbf">14</span><span color="#ffffff">/</span><span color="#ffdfbf">20</span><span color="#ffffff">点，微粒存在时每1秒</span><span color="#ffdfbf">+1</span><span color="#ffffff">点，填满后吸收全部时间微粒；微粒全部摧毁后，进度清空；每次吸收微粒后，将为角色施加一层「末日时计」。</span></p>
+			</content>
+		</RichText>
+		<RichText x="1442" y="1184" width="315" height="212" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffbf">生之造物·远程：<span color="#ffffff">生命值</span><span color="#ffdfbf">185501</span><span color="#ffffff">(5.0F)，攻击力</span><span color="#ffdfbf">7613</span><span color="#ffffff">(4.0B2)，会发射3枚弹幕远程攻击，每枚造成</span><span color="#b8b8b8">100%</span><span color="#ffffff">攻击力的伤害。<br/><br/><br/></span><span>「性命」：</span><span color="#ffffff">初始为</span><span color="#ffdfbf">100%</span><span color="#ffffff">，受到灾厄之眼的攻击</span><span color="#ffdfbf">-20.1%</span><span color="#ffffff">，受到死之造物的攻击</span><span color="#ffdfbf">-2.5%</span><span color="#ffffff">，当该值降至</span><span color="#ffdfbf">0.1%</span><span color="#ffffff">时使当前角色直接倒下。<br/><br/></span><span>滞域：</span><span color="#ffffff">范围内的角色移动速度降低</span><span color="#ffdfbf">60%</span><span color="#ffffff">，5s后消失。</span></p>
+			</content>
+		</RichText>
+		<RichText x="1090" y="1184" width="313" height="270" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="仓耳渔阳体 W03" fontSize="16" fontWeight="bold" color="#ffffbf">生之造物·近战：<span color="#ffffff">生命值</span><span color="#ffdfbf">185501</span><span color="#ffffff">(5.0F)，攻击力</span><span color="#ffdfbf">7613</span><span color="#ffffff">(4.0B2)，会进行2段普攻攻击，造成</span><span color="#b8b8b8">50%</span><span color="#ffffff">攻击力的伤害，以及旋转攻击，造成</span><span color="#b8b8b8">100%</span><span color="#ffffff">攻击力的伤害。<br/><br/></span><span>死之造物：</span><span color="#ffffff">生命值</span><span color="#ffdfbf">185501</span><span color="#ffffff">(5.0F)，攻击力</span><span color="#ffdfbf">28547</span><span color="#ffffff">(15.0B2)，会进行近战攻击，以及远程激光攻击，均造成</span><span color="#b8b8b8">100%</span><span color="#ffffff">攻击力的伤害。<br/><br/></span><span>时间微粒：</span><span color="#ffffff">继承永恒矩阵的</span><span color="#ffdfbf">100%的生命值</span><span color="#ffffff">，使用有附着的</span><span color="#99ffff">冰</span><span color="#ffffff">/</span><span color="#7fffd7">风</span><span color="#ffffff">攻击</span><span color="#ffdfbf">4</span><span color="#ffffff">次即可摧毁，或先用任意</span><span color="#99ffff">冰</span><span color="#ffffff">攻击冻住微粒，再使用任意</span><span color="#7fffd7">风</span><span color="#ffffff">攻击即可立即摧毁。摧毁后</span><span color="#ffdfbf">恢复10%元素能量与特殊能量</span><span color="#ffffff">。</span></p>
+			</content>
+		</RichText>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_17.png')" x="64" y="224" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_18.png')" x="596" y="171" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_19.png')" x="1268" y="523" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_20.png')" x="596" y="907" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_21.png')" x="1268" y="171" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_22.png')" x="596" y="523" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_23.png')" x="1248" y="150" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_24.png')" x="576" y="150" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_25.png')" x="1248" y="502" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_26.png')" x="576" y="502" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_27.png')" x="576" y="886" blendMode="normal">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_28.png')" x="719" y="137">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_29.png')" x="719" y="490">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_30.png')" x="719" y="873">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_31.png')" x="1392" y="138">
+		</BitmapImage>
+		<BitmapImage source="@Embed('/永恒超验统辖矩阵1.assets/Image_32.png')" x="1390" y="490">
+		</BitmapImage>
+		<RichText x="72" y="657" fontFamily="仓耳渔阳体 W04" fontSize="40" fontStyle="italic" fontWeight="normal" color="#e3d2c4" width="286" height="43" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="1">
+			<content>
+				<p fontFamily="仓耳渔阳体 W04" fontSize="40" fontStyle="italic" color="#e3d2c4">「全域监护者」</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+		<RichText x="59" y="705" fontFamily="SDK_SC_Web" fontSize="20" fontStyle="italic" fontWeight="normal" color="#e3d2c4" width="445" height="25" kerning="off" blendMode="normal" whiteSpaceCollapse="preserve" alpha="0.7490196078431373">
+			<content>
+				<p fontFamily="SDK_SC_Web" fontSize="20" fontStyle="italic" color="#e3d2c4">Totalitarian Regulatory Overseer Network</p>
+			</content>
+			<filters>
+				<DropShadowFilter angle="40" color="#eeeeee" distance="10" alpha="0.75" quality="2" blurX="25" blurY="25"/>
+			</filters>
+		</RichText>
+	</Group>
+</Graphic>
